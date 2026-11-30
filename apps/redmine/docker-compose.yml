@@ -1,7 +1,7 @@
 services:
   redmine:
     container_name: 'redmine'
-    image: 'redmine:7.0.3@sha256:c3c9da0407e99b2a47af9e0af7b06bce1a3cfec16def1c14cd1fae61e3fa0770'
+    image: 'redmine:7.0.3@sha256:b804b9afbca37d908899b0cec3b1f40fac04779fe4e7ae8983044ba0eeee1feb'
     restart: 'unless-stopped'
     user: '999:999'
     mem_limit: 1G
