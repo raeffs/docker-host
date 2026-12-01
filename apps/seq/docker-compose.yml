@@ -1,7 +1,7 @@
 services:
   seq:
     container_name: 'seq'
-    image: 'datalust/seq:2026.1@sha256:76f6ecdf9f742442f5b7e31eb9b94084b952af0575049d5c1e9d9101a6c8100f'
+    image: 'datalust/seq:2026.2@sha256:a3fd7be209010dc29f8af916f0cd4052eaf393e60cf264e70b6178e8b0cbebf4'
     restart: 'unless-stopped'
     user: '999:999'
     read_only: true
