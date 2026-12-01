@@ -1,7 +1,7 @@
 services:
   tandoor:
     container_name: 'tandoor'
-    image: 'ghcr.io/tandoorrecipes/recipes:2.7.8@sha256:93dbc69a4a6843ea8637cb0e827835687a5b4b79b652074e8eb207efedc9c5a0'
+    image: 'ghcr.io/tandoorrecipes/recipes:2.7.9@sha256:a131a8a43fa3811c1e5127f73059c95324c0fd6208564f29f2109fd5b2b84424'
     restart: 'unless-stopped'
     user: '65022:65022'
     mem_limit: 512M
