@@ -1,7 +1,7 @@
 services:
   dozzle:
     container_name: 'dozzle'
-    image: 'amir20/dozzle:v11.6.0@sha256:1c9b6b9f6b020482ad79059733b78105dd4e66e349fe451e00e140e20462fc8c'
+    image: 'amir20/dozzle:v11.6.2@sha256:eb26b30adc2284e7b1a0ba2aeda78b1665c5271942c4b00c9d68e5a313ea4ac9'
     restart: 'unless-stopped'
     user: '65003:65003'
     read_only: true
