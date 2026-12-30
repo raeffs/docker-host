@@ -1,7 +1,7 @@
 services:
   bonob:
     container_name: 'bonob'
-    image: 'ghcr.io/simojenki/bonob:v0.15.1@sha256:e350673556449a640d0ba3f2c197fb00b69c7062175c862071c3bb6a1f07c558'
+    image: 'ghcr.io/simojenki/bonob:v0.16.0@sha256:d30d0212ac62e36c946d89ccbcaef844876457c12ef974248ea672ba6033c077'
     restart: 'unless-stopped'
     user: '65011:65011'
     read_only: true
